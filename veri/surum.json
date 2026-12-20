@@ -1,0 +1,28 @@
+{
+  "veriSurumu": "2026-12-20",
+  "titck": {
+    "ruhsatli": {
+      "dosya": "ruhsatli_2026-12-18.xlsx",
+      "tarih": "2026-12-18",
+      "ad": "TİTCK Ruhsatlı Beşeri Tıbbi Ürünler Listesi"
+    },
+    "skrs": {
+      "dosya": "skrs_2026-12-15.xlsx",
+      "tarih": "2026-12-15",
+      "ad": "TİTCK SKRS E-Reçete İlaç ve Diğer Farmasötik Ürünler Listesi"
+    }
+  },
+  "cpic": {
+    "veritabaniSurumu": "v1.62.0",
+    "erisimTarihi": "2026-12-19",
+    "kilavuzSurumu": 69
+  },
+  "thd": "Eritrosit Hastalıkları ve Hemoglobin Bozuklukları Tanı ve Tedavi Kılavuzu, Sürüm 1.4, Ağustos 2025",
+  "ansm": "Médicaments et déficit en G6PD; veri Aralık 2013 (trimetoprim Mayıs 2019)",
+  "kubTarama": {
+    "belgeSayisi": 181,
+    "maddeSayisi": 144
+  },
+  "renkKurali": "A (Türk prospektüsü + THD 2025 + CPIC, en sıkısı)",
+  "klinikOnay": null
+}
